@@ -12,4 +12,4 @@ But there are customers who want to have everything separate, then you need to i
 
 https://docs.openshift.com/container-platform/4.5/installing/install_config/installing-restricted-networks-preparations.html#installation-adding-registry-pull-secret_installing-restricted-networks-preparations
 
-Tip: Have a Nexus based repository mirror available on a USB stick or something for easier setup
+**Tip**: Have a Nexus based repository mirror available on a USB stick or something for easier setup
