@@ -10,5 +10,6 @@ Bastion node with 5 Services are needed:
 Often customer has the services already and you just need the Bastion node for the delta (registry etc.), not for everything.
 But there are customers who want to have everything separate, then you need to install a full-blown bastion server, and probably HA as well.
 
-
 https://docs.openshift.com/container-platform/4.5/installing/install_config/installing-restricted-networks-preparations.html#installation-adding-registry-pull-secret_installing-restricted-networks-preparations
+
+Tip: Have a Nexus based repository mirror available on a USB stick or something for easier setup
