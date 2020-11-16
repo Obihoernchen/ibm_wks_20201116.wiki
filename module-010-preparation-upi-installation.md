@@ -19,3 +19,5 @@ Intermediate certificates are valid for 1h / 24h only. Be careful! But there is 
 If you reinstall a cluster, always move the old ocp4 directory as it can contain old outdated certificates.
 
 Master nodes should be dedicated and should not schedule jobs, there for set `mastersSchedulable` to false in manifest files.
+
+**Be careful, CN name of mirror certificate and URL has to match everywhere!!!**
