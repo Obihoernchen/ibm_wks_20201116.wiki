@@ -5,3 +5,5 @@
 * Apache
 * HAProxy
 * NTP
+
+For disconnected installation also local registry.
