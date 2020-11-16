@@ -17,3 +17,5 @@ https://docs.openshift.com/container-platform/4.5/installing/install_config/inst
 Intermediate certificates are valid for 1h / 24h only. Be careful! But there is a command to force a certificate renewal.
 
 If you reinstall a cluster, always move the old ocp4 directory as it can contain old outdated certificates.
+
+Master nodes should be dedicated and should not schedule jobs, there for set `mastersSchedulable` to false in manifest files.
