@@ -63,3 +63,9 @@ openshift-apiserver                                apiserver-5b4fdbb6b6-x5tq4   
 openshift-authentication-operator                  authentication-operator-9fbfc77cf-4fwhd                      1/1     Running     2          4h4m
 # [...]
 ```
+
+Get logs 
+
+```
+oc get events -n <namespace>
+```
