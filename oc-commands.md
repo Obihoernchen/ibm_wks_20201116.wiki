@@ -69,3 +69,9 @@ Get logs
 ```
 oc get events -n <namespace>
 ```
+
+Switch namespace
+
+```
+oc project <namespace>
+```
