@@ -1,0 +1,1 @@
+Should be 3 infrastructure nodes in big environments as it does not make sense to use all worker nodes and infrastructure nodes as well
