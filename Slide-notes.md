@@ -1,3 +1,5 @@
 ### Networks
 Service and Pod SDN needs to have seperate networks!   
 Do not use IPs from an existing corporate network!
+
+Use big subnets as each pod gets an IP.
