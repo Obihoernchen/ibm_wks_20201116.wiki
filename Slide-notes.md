@@ -6,3 +6,5 @@ Use big subnets as each pod gets an IP.
 
 ### Storage
 Usually should be outside of OCP cluster.
+
+Often seen: https://github.com/NetApp/trident
