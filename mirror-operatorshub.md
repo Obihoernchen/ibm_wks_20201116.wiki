@@ -1,4 +1,4 @@
-You need to mirror the operatorshub for disconnected installations as welll.
+You need to mirror the operatorshub for disconnected installations as well.
 
 https://access.redhat.com/documentation/en-us/red_hat_openshift_container_storage/4.5/html/preparing_to_deploy_in_a_disconnected_environment/adding-mirror-registry-authentication-details_rhocs
 
