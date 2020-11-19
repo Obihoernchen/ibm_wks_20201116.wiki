@@ -1,0 +1,1 @@
+Tip: Save `/root/ocp4/auth` files until you have a proper authentication set up.
