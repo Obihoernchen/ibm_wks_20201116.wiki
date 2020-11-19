@@ -1,0 +1,1 @@
+https://docs.openshift.com/container-platform/4.5/applications/projects/configuring-project-creation.html
