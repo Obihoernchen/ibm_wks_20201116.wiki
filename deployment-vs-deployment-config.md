@@ -1,2 +1,2 @@
-Depoyment = Kubernetes object
+Depoyment = Kubernetes object  
 Deployment Config = enhanced OpenShift version of Deployment
