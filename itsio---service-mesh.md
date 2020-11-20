@@ -1,0 +1,1 @@
+https://docs.openshift.com/container-platform/4.5/service_mesh/v1x/installing-ossm.html
