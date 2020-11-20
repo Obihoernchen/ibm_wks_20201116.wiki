@@ -1,7 +1,4 @@
-Ansible scripts
-
 What mirror?
-
 
 ArgoCD no OCP GUI?
   - way to disable GUI?
